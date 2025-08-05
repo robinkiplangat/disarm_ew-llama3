@@ -1,4 +1,4 @@
-## Readme Documentation
+## Documentation
 
 This section provides detailed documentation about the finetuning process, including the methodology, data used, training parameters, and potential evaluation methods.
 
@@ -8,9 +8,9 @@ The process involved finetuning a pre-trained language model, specifically `unsl
 
 ### Data
 
-The dataset used for training was a combination of JSON files from different sources, including Disarm, Twitter, TikTok, and Telegram. These files were located in the `/content/drive/MyDrive/ColabNotebooks/EleWa/v02/_converted/` directory.
+The dataset used for training was a combination of JSON files from different sources, including Disarm, Twitter, TikTok, and Telegram. These files were located in the `/_converted/` directory.
 
-A data preprocessing step was performed to harmonize the schema of these JSON files. This involved identifying a unified set of keys present across all files and adding missing keys with default values to ensure a consistent structure. The harmonized files were saved to a new directory: `/content/drive/MyDrive/ColabNotebooks/EleWa/v02/_converted_harmonized/`.
+A data preprocessing step was performed to harmonize the schema of these JSON files. This involved identifying a unified set of keys present across all files and adding missing keys with default values to ensure a consistent structure. The harmonized files were saved to a new directory: `/_converted_harmonized/`.
 
 The harmonized data was then loaded and formatted into a dataset suitable for training with the Hugging Face `datasets` library. The `alpaca_prompt` format was applied to each example, combining the instruction, input, and output into a single text field, with an End-of-Sequence (EOS) token appended.
 
@@ -36,11 +36,10 @@ The key training parameters used were:
 - **Training Steps:** The model was trained for 60 steps for demonstration purposes. For a full training run, `num_train_epochs=1` should be set and `max_steps` to `None`.
 - **Random Seed:** 3407
 
-The training process took approximately 7.9 minutes for 60 steps, utilizing about 7.625 GB of GPU memory.
 
 ### Weights and Adapters
 
-After training, the LoRA adapters were saved locally to the directory "disarm_ew-llama3_lora_model" and also pushed to the Hugging Face Hub repository "ArapCheruiyot/disarm_ew-llama3_lora_model". These adapters contain the learned weights and can be used with the base model for inference.
+After training, the LoRA adapters were saved locally to the directory "disarm_ew-llama3_lora_model" and also pushed to the Hugging Face Hub repository "disarm_ew-llama3_lora_model". These adapters contain the learned weights and can be used with the base model for inference.
 
 The notebook also demonstrates how to merge the LoRA adapters with the base model to create a single model in `float16` and `int4` formats, which were also pushed to the Hugging Face Hub. Additionally, the process for converting the model to the GGUF format for use with `llama.cpp` and other compatible interfaces is outlined.
 
