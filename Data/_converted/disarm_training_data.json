@@ -1,0 +1,3420 @@
+{
+  "metadata": {
+    "created_at": "2025-08-04T14:53:34.984413",
+    "schema_version": "1.0",
+    "statistics": {
+      "total_examples": 101,
+      "by_platform": {
+        "disarm": 101
+      },
+      "by_task_type": {
+        "disarm_classification": 101
+      },
+      "by_language": {
+        "en": 101
+      },
+      "total_size_mb": 0
+    }
+  },
+  "examples": [
+    {
+      "id": "DISARM_narratives_0_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A viral WhatsApp broadcast claims that the BVAS (Bimodal Voter Accreditation System) machines have been pre-loaded with votes by INEC in favour of the incumbent party. The message includes a grainy, out-of-context video of an INEC official handling a machine.",
+      "output": "{\n  \"meta_narrative\": \"Compromised Election Technology\",\n  \"primary_disarm_technique\": \"T0022.002: Develop Original Conspiracy Theory Narratives\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"BVAS\",\n    \"INEC\",\n    \"pre-loaded\",\n    \"rigged\",\n    \"incumbent\",\n    \"WhatsApp broadcast\",\n    \"out-of-context video\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-001",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Compromised Election Technology",
+        "primary_disarm_technique": "T0022.002: Develop Original Conspiracy Theory Narratives",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "BVAS",
+          "INEC",
+          "pre-loaded",
+          "rigged",
+          "incumbent",
+          "WhatsApp broadcast",
+          "out-of-context video"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.978930"
+    },
+    {
+      "id": "DISARM_narratives_1_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "On Twitter, a coordinated network of accounts using a specific hashtag claim that a presidential candidate, if elected, will enforce a 'Fulanization agenda' to seize land from indigenous communities in the Middle Belt and South.",
+      "output": "{\n  \"meta_narrative\": \"Ethnic Mobilization\",\n  \"primary_disarm_technique\": \"T0135.004: Polarise\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Fulanization\",\n    \"agenda\",\n    \"land grab\",\n    \"Middle Belt\",\n    \"ethnic group names\",\n    \"coordinated hashtags\",\n    \"network of accounts\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-002",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Ethnic Mobilization",
+        "primary_disarm_technique": "T0135.004: Polarise",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Fulanization",
+          "agenda",
+          "land grab",
+          "Middle Belt",
+          "ethnic group names",
+          "coordinated hashtags",
+          "network of accounts"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.978960"
+    },
+    {
+      "id": "DISARM_narratives_2_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A photoshopped image showing a major candidate looking frail and sick in a foreign hospital circulates on Facebook. Accompanying text claims he is unfit to govern due to a secret, life-threatening illness.",
+      "output": "{\n  \"meta_narrative\": \"Character Assassination (Health)\",\n  \"primary_disarm_technique\": \"T0086.003: Deceptively Edit Images (Cheap Fakes)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"candidate name\",\n    \"health\",\n    \"sick\",\n    \"hospital\",\n    \"unfit\",\n    \"photoshopped image\",\n    \"secret illness\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-003",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Character Assassination (Health)",
+        "primary_disarm_technique": "T0086.003: Deceptively Edit Images (Cheap Fakes)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "candidate name",
+          "health",
+          "sick",
+          "hospital",
+          "unfit",
+          "photoshopped image",
+          "secret illness"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.978980"
+    },
+    {
+      "id": "DISARM_narratives_3_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A PDF designed to look like an official INEC result sheet is shared widely on WhatsApp groups moments after polls close, showing a candidate winning by a landslide. This is done to pre-condition supporters to reject the official results.",
+      "output": "{\n  \"meta_narrative\": \"The Rigged Election\",\n  \"primary_disarm_technique\": \"T0085.004: Develop Document\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"INEC\",\n    \"result sheet\",\n    \"PDF\",\n    \"leaked results\",\n    \"official\",\n    \"landslide win\",\n    \"breaking\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-004",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Rigged Election",
+        "primary_disarm_technique": "T0085.004: Develop Document",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "INEC",
+          "result sheet",
+          "PDF",
+          "leaked results",
+          "official",
+          "landslide win",
+          "breaking"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.978995"
+    },
+    {
+      "id": "DISARM_narratives_4_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "On election morning, a broadcast message designed to look like a security alert from the Police or DSS warns of an imminent terrorist attack on polling units in an opposition stronghold (e.g., a specific LGA in Lagos or Kano).",
+      "output": "{\n  \"meta_narrative\": \"Fabricated Security Threats\",\n  \"primary_disarm_technique\": \"T0139.001: Discourage (from voting)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Security Alert\",\n    \"Police\",\n    \"DSS\",\n    \"polling unit\",\n    \"imminent attack\",\n    \"stay home\",\n    \"LGA name\",\n    \"opposition stronghold\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Voter Suppression\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-005",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Fabricated Security Threats",
+        "primary_disarm_technique": "T0139.001: Discourage (from voting)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Security Alert",
+          "Police",
+          "DSS",
+          "polling unit",
+          "imminent attack",
+          "stay home",
+          "LGA name",
+          "opposition stronghold"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979011"
+    },
+    {
+      "id": "DISARM_narratives_5_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A series of slickly-produced infographics and short videos are promoted on Instagram and TikTok, highlighting a 'third-force' candidate's supposed incorruptibility and contrasting it with the alleged corruption of the two main parties. The hashtag #TheOnlyAlternative goes viral.",
+      "output": "{\n  \"meta_narrative\": \"The Populist Savior\",\n  \"primary_disarm_technique\": \"T0086.004: Aggregate Information into Evidence Collages\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"infographic\",\n    \"third force\",\n    \"incorruptible\",\n    \"new generation\",\n    \"savior\",\n    \"youth-focused hashtags\",\n    \"TikTok\"\n  ],\n  \"platform\": \"Instagram\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-006",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Populist Savior",
+        "primary_disarm_technique": "T0086.004: Aggregate Information into Evidence Collages",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "infographic",
+          "third force",
+          "incorruptible",
+          "new generation",
+          "savior",
+          "youth-focused hashtags",
+          "TikTok"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979026"
+    },
+    {
+      "id": "DISARM_narratives_6_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A blog post on an inauthentic news site claims a candidate is a puppet of Western powers. The 'evidence' is a photo of the candidate meeting with the US ambassador, reframed as him 'receiving instructions'.",
+      "output": "{\n  \"meta_narrative\": \"Neocolonial Interference\",\n  \"primary_disarm_technique\": \"T0023.001: Reframe Context\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Western puppet\",\n    \"US Ambassador\",\n    \"UK High Commissioner\",\n    \"receiving instructions\",\n    \"neocolonialism\",\n    \"inauthentic news site\"\n  ],\n  \"platform\": \"Blogs\",\n  \"language\": \"en\",\n  \"category\": \"Geopolitical Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-007",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Neocolonial Interference",
+        "primary_disarm_technique": "T0023.001: Reframe Context",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Western puppet",
+          "US Ambassador",
+          "UK High Commissioner",
+          "receiving instructions",
+          "neocolonialism",
+          "inauthentic news site"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979040"
+    },
+    {
+      "id": "DISARM_narratives_7_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A deepfake video of a prominent Pentecostal pastor appears to prophesy the victory of a specific candidate, calling it 'God's will for Nigeria.' The video is amplified by partisan religious influencers.",
+      "output": "{\n  \"meta_narrative\": \"Religious Mobilization\",\n  \"primary_disarm_technique\": \"T0087.001: Develop AI-Generated Videos (Deepfakes)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"prophecy\",\n    \"pastor name\",\n    \"God's will\",\n    \"divine mandate\",\n    \"deepfake video\",\n    \"endorsed by God\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-008",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Religious Mobilization",
+        "primary_disarm_technique": "T0087.001: Develop AI-Generated Videos (Deepfakes)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "prophecy",
+          "pastor name",
+          "God's will",
+          "divine mandate",
+          "deepfake video",
+          "endorsed by God"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979124"
+    },
+    {
+      "id": "DISARM_narratives_8_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "After an election is challenged in court, doctored screenshots of bank alerts are circulated, allegedly showing payments from the ruling party to the accounts of the Supreme Court judges presiding over the case.",
+      "output": "{\n  \"meta_narrative\": \"The Biased Judiciary\",\n  \"primary_disarm_technique\": \"T0089.003: Alter Authentic Documents (or create fake ones)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Supreme Court\",\n    \"judges\",\n    \"bribe\",\n    \"PEPT\",\n    \"doctored screenshot\",\n    \"bank alert\",\n    \"justice for sale\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-009",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Biased Judiciary",
+        "primary_disarm_technique": "T0089.003: Alter Authentic Documents (or create fake ones)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Supreme Court",
+          "judges",
+          "bribe",
+          "PEPT",
+          "doctored screenshot",
+          "bank alert",
+          "justice for sale"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979151"
+    },
+    {
+      "id": "DISARM_narratives_9_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A fake announcement, styled to look like an official INEC communication, states that voting in certain wards has been postponed or the polling unit location has been changed at the last minute, causing confusion and disenfranchisement.",
+      "output": "{\n  \"meta_narrative\": \"Manipulating Logistics\",\n  \"primary_disarm_technique\": \"T0098: Establish Inauthentic News Sites (or cloned assets)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"INEC\",\n    \"announcement\",\n    \"postponed\",\n    \"polling unit change\",\n    \"official communication\",\n    \"fake graphic\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Voter Suppression\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-010",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Manipulating Logistics",
+        "primary_disarm_technique": "T0098: Establish Inauthentic News Sites (or cloned assets)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "INEC",
+          "announcement",
+          "postponed",
+          "polling unit change",
+          "official communication",
+          "fake graphic"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979184"
+    },
+    {
+      "id": "DISARM_narratives_10_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "In the Lagos gubernatorial election, a campaign emerges with the slogan 'Lagos is not a no-man's land,' targeting the Igbo community and suggesting that a vote for an opposition candidate would lead to an economic takeover by 'outsiders.'",
+      "output": "{\n  \"meta_narrative\": \"Settler/Outsider Threat\",\n  \"primary_disarm_technique\": \"T0079: Divide\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Lagos\",\n    \"Igbo\",\n    \"no-man's land\",\n    \"outsider\",\n    \"takeover\",\n    \"indigene\",\n    \"gubernatorial\"\n  ],\n  \"platform\": \"TikTok\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-011",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Settler/Outsider Threat",
+        "primary_disarm_technique": "T0079: Divide",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Lagos",
+          "Igbo",
+          "no-man's land",
+          "outsider",
+          "takeover",
+          "indigene",
+          "gubernatorial"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979255"
+    },
+    {
+      "id": "DISARM_narratives_11_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A story is planted on a popular but disreputable blog claiming a socially conservative, Muslim candidate was seen drinking alcohol and partying in Dubai, accompanied by blurry photos.",
+      "output": "{\n  \"meta_narrative\": \"Character Assassination (Morality)\",\n  \"primary_disarm_technique\": \"T0085.003: Develop Inauthentic News Articles\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"candidate name\",\n    \"hypocrite\",\n    \"Dubai\",\n    \"scandal\",\n    \"gossip blog\",\n    \"immoral\",\n    \"blurry photo\"\n  ],\n  \"platform\": \"Blogs\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-012",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Character Assassination (Morality)",
+        "primary_disarm_technique": "T0085.003: Develop Inauthentic News Articles",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "candidate name",
+          "hypocrite",
+          "Dubai",
+          "scandal",
+          "gossip blog",
+          "immoral",
+          "blurry photo"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979275"
+    },
+    {
+      "id": "DISARM_narratives_12_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A conspiracy theory spreads that the INEC Chairman has a hidden familial relationship with a major candidate, implying his impartiality is compromised. This is based on sharing the same (common) surname.",
+      "output": "{\n  \"meta_narrative\": \"Discrediting INEC Leadership\",\n  \"primary_disarm_technique\": \"T0022: Leverage Conspiracy Theory Narratives\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"INEC Chairman\",\n    \"familial relationship\",\n    \"relative\",\n    \"compromised\",\n    \"impartiality\",\n    \"conspiracy theory\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-013",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Discrediting INEC Leadership",
+        "primary_disarm_technique": "T0022: Leverage Conspiracy Theory Narratives",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "INEC Chairman",
+          "familial relationship",
+          "relative",
+          "compromised",
+          "impartiality",
+          "conspiracy theory"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979288"
+    },
+    {
+      "id": "DISARM_narratives_13_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "During a tense post-election period, an old video of military tanks moving in Abuja is recirculated with a new caption: 'Military takes over as election fails!' to create panic and undermine the transition.",
+      "output": "{\n  \"meta_narrative\": \"The Impending Coup\",\n  \"primary_disarm_technique\": \"T0084: Reuse Existing Content\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Military takeover\",\n    \"coup\",\n    \"tanks\",\n    \"Abuja\",\n    \"breaking news\",\n    \"recirculated video\"\n  ],\n  \"platform\": \"TikTok\",\n  \"language\": \"en\",\n  \"category\": \"Geopolitical Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-014",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Impending Coup",
+        "primary_disarm_technique": "T0084: Reuse Existing Content",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Military takeover",
+          "coup",
+          "tanks",
+          "Abuja",
+          "breaking news",
+          "recirculated video"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979302"
+    },
+    {
+      "id": "DISARM_narratives_14_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate's foundation runs a massive 'Trader Moni' or 'Empowerment Scheme' weeks before the election, providing small cash grants. While legal, it's framed online as direct evidence of the candidate's generosity and a reason to vote for them.",
+      "output": "{\n  \"meta_narrative\": \"Vote Buying Disguised as Empowerment\",\n  \"primary_disarm_technique\": \"T0136.004: Boost Reputation\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Trader Moni\",\n    \"empowerment\",\n    \"cash grant\",\n    \"generosity\",\n    \"vote buying\",\n    \"stomach infrastructure\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-015",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Vote Buying Disguised as Empowerment",
+        "primary_disarm_technique": "T0136.004: Boost Reputation",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Trader Moni",
+          "empowerment",
+          "cash grant",
+          "generosity",
+          "vote buying",
+          "stomach infrastructure"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979315"
+    },
+    {
+      "id": "DISARM_narratives_15_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A tweet from a fake, verified account impersonating a foreign politician (e.g., a US Senator) praises a Nigerian candidate, which is then screenshot and celebrated by supporters as a sign of international credibility.",
+      "output": "{\n  \"meta_narrative\": \"Fake Foreign Endorsement\",\n  \"primary_disarm_technique\": \"T0143.003: Impersonated Persona\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"foreign endorsement\",\n    \"US Senator\",\n    \"impersonated account\",\n    \"verified\",\n    \"international recognition\",\n    \"screenshot\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-016",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Fake Foreign Endorsement",
+        "primary_disarm_technique": "T0143.003: Impersonated Persona",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "foreign endorsement",
+          "US Senator",
+          "impersonated account",
+          "verified",
+          "international recognition",
+          "screenshot"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979329"
+    },
+    {
+      "id": "DISARM_narratives_16_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A doctored quote is attributed to a Southern, Christian candidate where he appears to insult the Prophet Muhammad. This is spread in conservative Northern WhatsApp groups to provoke religious outrage.",
+      "output": "{\n  \"meta_narrative\": \"Weaponizing Blasphemy\",\n  \"primary_disarm_technique\": \"T0023: Distort Facts\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"insult Prophet\",\n    \"blasphemy\",\n    \"Christian candidate\",\n    \"doctored quote\",\n    \"religious outrage\",\n    \"North\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-017",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Weaponizing Blasphemy",
+        "primary_disarm_technique": "T0023: Distort Facts",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "insult Prophet",
+          "blasphemy",
+          "Christian candidate",
+          "doctored quote",
+          "religious outrage",
+          "North"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979342"
+    },
+    {
+      "id": "DISARM_narratives_17_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A Twitter user posing as a 'cybersecurity expert' posts a thread claiming the IReV (INEC Result Viewing) portal's source code has a backdoor, making all uploaded results untrustworthy. The thread uses complex but meaningless jargon to sound credible.",
+      "output": "{\n  \"meta_narrative\": \"Compromised Election Technology\",\n  \"primary_disarm_technique\": \"T0045: Use Fake Experts\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"IReV\",\n    \"source code\",\n    \"backdoor\",\n    \"cybersecurity\",\n    \"expert thread\",\n    \"technical jargon\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-018",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Compromised Election Technology",
+        "primary_disarm_technique": "T0045: Use Fake Experts",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "IReV",
+          "source code",
+          "backdoor",
+          "cybersecurity",
+          "expert thread",
+          "technical jargon"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979355"
+    },
+    {
+      "id": "DISARM_narratives_18_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A disinformation actor creates a website that looks identical to a trusted fact-checking organization like 'Africa Check' or 'Dubawa'. They publish an article 'debunking' a true claim about their candidate or 'confirming' a false claim about an opponent.",
+      "output": "{\n  \"meta_narrative\": \"Hijacking Fact-Checks\",\n  \"primary_disarm_technique\": \"T0098.001: Create Inauthentic News Sites (clones)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Africa Check\",\n    \"Dubawa\",\n    \"fact-check\",\n    \"cloned website\",\n    \"debunked\",\n    \"imposter content\"\n  ],\n  \"platform\": \"Websites\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-019",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Hijacking Fact-Checks",
+        "primary_disarm_technique": "T0098.001: Create Inauthentic News Sites (clones)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Africa Check",
+          "Dubawa",
+          "fact-check",
+          "cloned website",
+          "debunked",
+          "imposter content"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979374"
+    },
+    {
+      "id": "DISARM_narratives_19_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate consistently labels the media, civil society, and even other opposition parties as 'the establishment.' Any criticism from these sources is then framed as 'the establishment fighting back,' which reinforces loyalty among their base.",
+      "output": "{\n  \"meta_narrative\": \"The Anti-Establishment Crusader\",\n  \"primary_disarm_technique\": \"T0003: Leverage Existing Narratives (of distrust)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"the establishment\",\n    \"corrupt media\",\n    \"fighting back\",\n    \"anti-establishment\",\n    \"victim narrative\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-020",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Anti-Establishment Crusader",
+        "primary_disarm_technique": "T0003: Leverage Existing Narratives (of distrust)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "the establishment",
+          "corrupt media",
+          "fighting back",
+          "anti-establishment",
+          "victim narrative"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979417"
+    },
+    {
+      "id": "DISARM_narratives_20_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "After a minor scuffle at a market between individuals of different ethnic groups, partisan actors amplify the story online as a full-blown 'ethnic clash,' sharing old videos of riots to create fear and link the violence to political opponents.",
+      "output": "{\n  \"meta_narrative\": \"Exaggerating Inter-Ethnic Violence\",\n  \"primary_disarm_technique\": \"T0084: Reuse Existing Content\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"ethnic clash\",\n    \"riot\",\n    \"old video\",\n    \"amplification\",\n    \"fear-mongering\",\n    \"market scuffle\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-021",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Exaggerating Inter-Ethnic Violence",
+        "primary_disarm_technique": "T0084: Reuse Existing Content",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "ethnic clash",
+          "riot",
+          "old video",
+          "amplification",
+          "fear-mongering",
+          "market scuffle"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979432"
+    },
+    {
+      "id": "DISARM_narratives_21_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "In the wake of coups in the Sahel, narratives emerge praising Russia as a 'true partner' while accusing a pro-Western candidate of wanting to allow French or US military bases in Nigeria. This taps into anti-imperialist sentiment.",
+      "output": "{\n  \"meta_narrative\": \"Pro-Russia / Anti-West Sentiment\",\n  \"primary_disarm_technique\": \"T0074.001: Geopolitical Advantage\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Russia\",\n    \"France\",\n    \"USA\",\n    \"military base\",\n    \"anti-imperialist\",\n    \"Sahel coup\",\n    \"true partner\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Geopolitical Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-022",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Pro-Russia / Anti-West Sentiment",
+        "primary_disarm_technique": "T0074.001: Geopolitical Advantage",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Russia",
+          "France",
+          "USA",
+          "military base",
+          "anti-imperialist",
+          "Sahel coup",
+          "true partner"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979446"
+    },
+    {
+      "id": "DISARM_narratives_22_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Viral posts claim that INEC has made it 'impossible' for young people to collect their PVCs (Permanent Voter Cards) in specific areas, aiming to create apathy and suppress the youth vote.",
+      "output": "{\n  \"meta_narrative\": \"Youth Disenfranchisement\",\n  \"primary_disarm_technique\": \"T0139.001: Discourage (from participation)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"PVC collection\",\n    \"youth vote\",\n    \"impossible\",\n    \"disenfranchisement\",\n    \"INEC\"\n  ],\n  \"platform\": \"Instagram\",\n  \"language\": \"en\",\n  \"category\": \"Voter Suppression\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-023",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Youth Disenfranchisement",
+        "primary_disarm_technique": "T0139.001: Discourage (from participation)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "PVC collection",
+          "youth vote",
+          "impossible",
+          "disenfranchisement",
+          "INEC"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979459"
+    },
+    {
+      "id": "DISARM_narratives_23_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "An infographic circulates showing a candidate who was formerly a legislator 'voted against' a popular bill (e.g., electoral reform). The infographic omits that they were absent that day or that the vote was procedural.",
+      "output": "{\n  \"meta_narrative\": \"Misrepresenting Voting Record\",\n  \"primary_disarm_technique\": \"T0023: Distort Facts\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"voting record\",\n    \"voted against\",\n    \"infographic\",\n    \"deceptive statistics\",\n    \"omitted context\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-024",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Misrepresenting Voting Record",
+        "primary_disarm_technique": "T0023: Distort Facts",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "voting record",
+          "voted against",
+          "infographic",
+          "deceptive statistics",
+          "omitted context"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979472"
+    },
+    {
+      "id": "DISARM_narratives_24_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A professionally designed graphic showing results from a non-existent polling organization (e.g., 'African Centre for Electoral Polling') is published, showing a candidate with an insurmountable lead to create a bandwagon effect.",
+      "output": "{\n  \"meta_narrative\": \"Fake Polls\",\n  \"primary_disarm_technique\": \"T0085.007: Create Fake Research\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"poll\",\n    \"survey\",\n    \"landslide lead\",\n    \"fake organization\",\n    \"bandwagon effect\",\n    \"professional graphic\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-025",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Fake Polls",
+        "primary_disarm_technique": "T0085.007: Create Fake Research",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "poll",
+          "survey",
+          "landslide lead",
+          "fake organization",
+          "bandwagon effect",
+          "professional graphic"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979485"
+    },
+    {
+      "id": "DISARM_narratives_25_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "During elections, any Igbo candidate is accused by opponents of being a secret IPOB sympathizer who will break up Nigeria. Conversely, IPOB-affiliated accounts may issue stay-at-home orders to suppress votes in the South-East.",
+      "output": "{\n  \"meta_narrative\": \"Weaponizing Biafra Agitation\",\n  \"primary_disarm_technique\": \"T0135.001: Smear\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"IPOB\",\n    \"Biafra\",\n    \"break up Nigeria\",\n    \"Igbo candidate\",\n    \"sit-at-home\",\n    \"South-East\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-026",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Weaponizing Biafra Agitation",
+        "primary_disarm_technique": "T0135.001: Smear",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "IPOB",
+          "Biafra",
+          "break up Nigeria",
+          "Igbo candidate",
+          "sit-at-home",
+          "South-East"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979498"
+    },
+    {
+      "id": "DISARM_narratives_26_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A network of newly created, seemingly unrelated Twitter accounts all begin posting similar messages of support for a policy or candidate at the same time, using the same hashtag to make it trend and appear like a grassroots movement.",
+      "output": "{\n  \"meta_narrative\": \"Astroturfing\",\n  \"primary_disarm_technique\": \"T0102.002: Create Echo Chambers/Filter Bubbles (Inauthentic)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Astroturfing\",\n    \"new accounts\",\n    \"similar messaging\",\n    \"coordinated posting\",\n    \"trending hashtag\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-027",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Astroturfing",
+        "primary_disarm_technique": "T0102.002: Create Echo Chambers/Filter Bubbles (Inauthentic)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Astroturfing",
+          "new accounts",
+          "similar messaging",
+          "coordinated posting",
+          "trending hashtag"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979515"
+    },
+    {
+      "id": "DISARM_narratives_27_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A fake university certificate for a candidate emerges online, or opponents launch a campaign questioning if the candidate ever attended the schools they claim, demanding they 'show their certificate'.",
+      "output": "{\n  \"meta_narrative\": \"Fabricated Educational Credentials\",\n  \"primary_disarm_technique\": \"T0040: Demand Insurmountable Proof\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"certificate\",\n    \"fake degree\",\n    \"scandal\",\n    \"show your certificate\",\n    \"educational records\"\n  ],\n  \"platform\": \"Blogs\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-028",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Fabricated Educational Credentials",
+        "primary_disarm_technique": "T0040: Demand Insurmountable Proof",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "certificate",
+          "fake degree",
+          "scandal",
+          "show your certificate",
+          "educational records"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979578"
+    },
+    {
+      "id": "DISARM_narratives_28_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A popular satirical news account posts a 'joke' story that a candidate has promised something absurd (e.g., 'to give every Nigerian 1 million naira'). Many followers take it seriously, and screenshots of the headline spread without the satirical context.",
+      "output": "{\n  \"meta_narrative\": \"Using Satire to Spread Disinformation\",\n  \"primary_disarm_technique\": \"T0023.001: Reframe Context (by removing satirical frame)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"satire\",\n    \"joke\",\n    \"screenshot\",\n    \"missing context\",\n    \"absurd promise\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-029",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Using Satire to Spread Disinformation",
+        "primary_disarm_technique": "T0023.001: Reframe Context (by removing satirical frame)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "satire",
+          "joke",
+          "screenshot",
+          "missing context",
+          "absurd promise"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979601"
+    },
+    {
+      "id": "DISARM_narratives_29_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A party fields a presidential ticket with two candidates of the same religion. Opponents frame this as a direct attack on the other religion, claiming it is a plot to 'Islamise' or 'Christianise' the government and exclude half the population.",
+      "output": "{\n  \"meta_narrative\": \"Christian-Christian / Muslim-Muslim Ticket\",\n  \"primary_disarm_technique\": \"T0135.004: Polarise\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Muslim-Muslim ticket\",\n    \"Christian-Christian ticket\",\n    \"religious balance\",\n    \"Islamisation\",\n    \"plot\",\n    \"exclusion\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-030",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Christian-Christian / Muslim-Muslim Ticket",
+        "primary_disarm_technique": "T0135.004: Polarise",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Muslim-Muslim ticket",
+          "Christian-Christian ticket",
+          "religious balance",
+          "Islamisation",
+          "plot",
+          "exclusion"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979614"
+    },
+    {
+      "id": "DISARM_narratives_30_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Unmarked thugs or party loyalists are filmed at a polling unit openly threatening voters, saying 'If you are not voting for [Party Name], go home!' The video is shared to intimidate voters in other areas.",
+      "output": "{\n  \"meta_narrative\": \"Threats at Polling Units\",\n  \"primary_disarm_technique\": \"T0140.002: Intimidate\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"thugs\",\n    \"polling unit\",\n    \"intimidation\",\n    \"threats\",\n    \"vote for X\",\n    \"voter suppression\"\n  ],\n  \"platform\": \"TikTok\",\n  \"language\": \"en\",\n  \"category\": \"Voter Intimidation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-031",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Threats at Polling Units",
+        "primary_disarm_technique": "T0140.002: Intimidate",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "thugs",
+          "polling unit",
+          "intimidation",
+          "threats",
+          "vote for X",
+          "voter suppression"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979627"
+    },
+    {
+      "id": "DISARM_narratives_31_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "When an international observer mission (e.g., from the EU or AU) releases a critical preliminary report, government-aligned accounts attack the mission's credibility, calling them biased, neocolonial, and ignorant of local realities.",
+      "output": "{\n  \"meta_narrative\": \"Delegitimizing Observers\",\n  \"primary_disarm_technique\": \"T0075.001: Discredit Credible Sources\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"election observers\",\n    \"EU mission\",\n    \"AU\",\n    \"biased report\",\n    \"neocolonial\",\n    \"foreign interference\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-032",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Delegitimizing Observers",
+        "primary_disarm_technique": "T0075.001: Discredit Credible Sources",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "election observers",
+          "EU mission",
+          "AU",
+          "biased report",
+          "neocolonial",
+          "foreign interference"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979640"
+    },
+    {
+      "id": "DISARM_narratives_32_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A wealthy candidate is repeatedly filmed eating at roadside 'bukas' or buying corn from street vendors. These clips are promoted to create an image of humility and connection to the common person, distracting from their policy positions.",
+      "output": "{\n  \"meta_narrative\": \"Exploiting 'Man of the People' Image\",\n  \"primary_disarm_technique\": \"T0136.004: Boost Reputation\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"man of the people\",\n    \"eating corn\",\n    \"buka\",\n    \"humility\",\n    \"staged photo-op\"\n  ],\n  \"platform\": \"Instagram\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-033",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Exploiting 'Man of the People' Image",
+        "primary_disarm_technique": "T0136.004: Boost Reputation",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "man of the people",
+          "eating corn",
+          "buka",
+          "humility",
+          "staged photo-op"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979677"
+    },
+    {
+      "id": "DISARM_narratives_33_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "On a crucial day (e.g., during a court hearing), a network of bots and trolls floods a specific hashtag with unrelated content, spam, or praise for their candidate, making it impossible for users to find authentic information about the event.",
+      "output": "{\n  \"meta_narrative\": \"Flooding the Information Space\",\n  \"primary_disarm_technique\": \"T0049: Flood Information Space\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"flooding\",\n    \"hashtag hijacking\",\n    \"bots\",\n    \"trolls\",\n    \"information overload\",\n    \"spam\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-034",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Flooding the Information Space",
+        "primary_disarm_technique": "T0049: Flood Information Space",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "flooding",
+          "hashtag hijacking",
+          "bots",
+          "trolls",
+          "information overload",
+          "spam"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979692"
+    },
+    {
+      "id": "DISARM_narratives_34_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A campaign invents a shadowy cabal (e.g., 'The Abuja Elite' or 'The Lagos-Ibadan Cabal') that is supposedly trying to stop their candidate. This tactic unites their base against a common, ill-defined enemy.",
+      "output": "{\n  \"meta_narrative\": \"Creating a Fake Enemy\",\n  \"primary_disarm_technique\": \"T0081.007: Identify Target Audience Adversaries (and invent them)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"cabal\",\n    \"shadowy elite\",\n    \"deep state\",\n    \"conspiracy\",\n    \"common enemy\",\n    \"victimhood\"\n  ],\n  \"platform\": \"Online Forums\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-035",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Creating a Fake Enemy",
+        "primary_disarm_technique": "T0081.007: Identify Target Audience Adversaries (and invent them)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "cabal",
+          "shadowy elite",
+          "deep state",
+          "conspiracy",
+          "common enemy",
+          "victimhood"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979705"
+    },
+    {
+      "id": "DISARM_narratives_35_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A widely circulated voice note on WhatsApp features an anonymous man claiming to be an INEC ad-hoc staff member. He 'confesses' in detail how he was instructed to manipulate results, providing a compelling but completely fabricated testimony.",
+      "output": "{\n  \"meta_narrative\": \"The Rigged Election\",\n  \"primary_disarm_technique\": \"T0088: Develop Audio-Based Content\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"voice note\",\n    \"INEC staff\",\n    \"confession\",\n    \"anonymous testimony\",\n    \"manipulate results\",\n    \"WhatsApp\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-036",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Rigged Election",
+        "primary_disarm_technique": "T0088: Develop Audio-Based Content",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "voice note",
+          "INEC staff",
+          "confession",
+          "anonymous testimony",
+          "manipulate results",
+          "WhatsApp"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979718"
+    },
+    {
+      "id": "DISARM_narratives_36_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Leaked, but forged, property deeds or bank statements are published on a blog, 'exposing' an opposition candidate's alleged ownership of lavish properties in London or Dubai, purchased with stolen public funds.",
+      "output": "{\n  \"meta_narrative\": \"Character Assassination (Corruption)\",\n  \"primary_disarm_technique\": \"T0089.003: Alter Authentic Documents\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"leaked documents\",\n    \"forged\",\n    \"London property\",\n    \"Dubai\",\n    \"stolen funds\",\n    \"corruption\"\n  ],\n  \"platform\": \"Blogs\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-037",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Character Assassination (Corruption)",
+        "primary_disarm_technique": "T0089.003: Alter Authentic Documents",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "leaked documents",
+          "forged",
+          "London property",
+          "Dubai",
+          "stolen funds",
+          "corruption"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979730"
+    },
+    {
+      "id": "DISARM_narratives_37_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Accounts pretending to be neutral or disillusioned youth push the narrative that 'all politicians are the same' and 'voting changes nothing,' specifically targeting young and first-time voters to discourage them from participating.",
+      "output": "{\n  \"meta_narrative\": \"Inciting Apathy\",\n  \"primary_disarm_technique\": \"T0143.002: Fabricated Persona\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"all the same\",\n    \"voting changes nothing\",\n    \"apathy\",\n    \"disillusioned youth\",\n    \"neutral persona\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Voter Suppression\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-038",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Inciting Apathy",
+        "primary_disarm_technique": "T0143.002: Fabricated Persona",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "all the same",
+          "voting changes nothing",
+          "apathy",
+          "disillusioned youth",
+          "neutral persona"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979743"
+    },
+    {
+      "id": "DISARM_narratives_38_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Old wounds from the Nigerian Civil War are reopened, with memes and posts accusing a major candidate of having a anti-Igbo historical family background, or accusing an Igbo candidate of wanting revenge for the war.",
+      "output": "{\n  \"meta_narrative\": \"Historical Grievance\",\n  \"primary_disarm_technique\": \"T0003: Leverage Existing Narratives (historical trauma)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Civil War\",\n    \"historical grievance\",\n    \"revenge\",\n    \"Igbo\",\n    \"old wounds\",\n    \"never forget\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-039",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Historical Grievance",
+        "primary_disarm_technique": "T0003: Leverage Existing Narratives (historical trauma)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Civil War",
+          "historical grievance",
+          "revenge",
+          "Igbo",
+          "old wounds",
+          "never forget"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979756"
+    },
+    {
+      "id": "DISARM_narratives_39_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate who has overseen projects funded by Chinese loans is labelled as 'selling Nigeria to China.' Images of Chinese laborers in Nigeria are used to stoke fears of a colonial-style debt trap.",
+      "output": "{\n  \"meta_narrative\": \"China as a Political Tool\",\n  \"primary_disarm_technique\": \"T0135.001: Smear\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"China\",\n    \"debt trap\",\n    \"selling Nigeria\",\n    \"Chinese loans\",\n    \"colonialism\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Geopolitical Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-040",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "China as a Political Tool",
+        "primary_disarm_technique": "T0135.001: Smear",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "China",
+          "debt trap",
+          "selling Nigeria",
+          "Chinese loans",
+          "colonialism"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979769"
+    },
+    {
+      "id": "DISARM_narratives_40_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Partisan accounts relentlessly tag a popular, neutral musician or actor in posts praising their candidate, goading them until they 'like' or make a vague positive comment, which is then amplified as a full-throated endorsement.",
+      "output": "{\n  \"meta_narrative\": \"Baiting Influencers\",\n  \"primary_disarm_technique\": \"T0039: Bait Influencer\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"influencer baiting\",\n    \"tagging celebrity\",\n    \"endorsement\",\n    \"like\",\n    \"amplification\",\n    \"neutral actor\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-041",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Baiting Influencers",
+        "primary_disarm_technique": "T0039: Bait Influencer",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "influencer baiting",
+          "tagging celebrity",
+          "endorsement",
+          "like",
+          "amplification",
+          "neutral actor"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979781"
+    },
+    {
+      "id": "DISARM_narratives_41_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A campaign releases a flood of professionally shot photos and videos of the candidate with their spouse, children, and grandchildren, aimed at portraying them as a stable, reliable patriarch, especially appealing to older, more conservative voters.",
+      "output": "{\n  \"meta_narrative\": \"The Family Man\",\n  \"primary_disarm_technique\": \"T0136.004: Boost Reputation\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"family man\",\n    \"patriarch\",\n    \"grandchildren\",\n    \"stable\",\n    \"professional photos\",\n    \"conservative values\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-042",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Family Man",
+        "primary_disarm_technique": "T0136.004: Boost Reputation",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "family man",
+          "patriarch",
+          "grandchildren",
+          "stable",
+          "professional photos",
+          "conservative values"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979794"
+    },
+    {
+      "id": "DISARM_narratives_42_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "An 'investigative' YouTube video uses Google Earth imagery to 'prove' that INEC collation centers are located in the private homes of ruling party chieftains, implying a plot to alter results.",
+      "output": "{\n  \"meta_narrative\": \"The Rigged Election\",\n  \"primary_disarm_technique\": \"T0087: Develop Video-Based Content\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"YouTube investigation\",\n    \"Google Earth\",\n    \"collation center\",\n    \"private home\",\n    \"conspiracy video\"\n  ],\n  \"platform\": \"YouTube\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-043",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Rigged Election",
+        "primary_disarm_technique": "T0087: Develop Video-Based Content",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "YouTube investigation",
+          "Google Earth",
+          "collation center",
+          "private home",
+          "conspiracy video"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979806"
+    },
+    {
+      "id": "DISARM_narratives_43_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "The ethnic or religious identity of a candidate's spouse is used as a weapon. For example, a Christian candidate with a Muslim spouse is accused of being a secret convert or untrustworthy by religious hardliners on both sides.",
+      "output": "{\n  \"meta_narrative\": \"Targeting Political Opponents' Spouses\",\n  \"primary_disarm_technique\": \"T0079: Divide (within a candidate's potential support base)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"candidate's spouse\",\n    \"inter-religious marriage\",\n    \"secret convert\",\n    \"untrustworthy\",\n    \"ethnic identity\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-044",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Targeting Political Opponents' Spouses",
+        "primary_disarm_technique": "T0079: Divide (within a candidate's potential support base)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "candidate's spouse",
+          "inter-religious marriage",
+          "secret convert",
+          "untrustworthy",
+          "ethnic identity"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979819"
+    },
+    {
+      "id": "DISARM_narratives_44_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A message is spread telling people they can 'vote with any finger' or that 'the ink is poisonous,' designed to increase the number of invalid ballots or discourage voting altogether.",
+      "output": "{\n  \"meta_narrative\": \"Misleading Information on Voting Procedure\",\n  \"primary_disarm_technique\": \"T0023: Distort Facts\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"voting procedure\",\n    \"invalid ballot\",\n    \"poisonous ink\",\n    \"false instructions\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Voter Suppression\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-045",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Misleading Information on Voting Procedure",
+        "primary_disarm_technique": "T0023: Distort Facts",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "voting procedure",
+          "invalid ballot",
+          "poisonous ink",
+          "false instructions"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979832"
+    },
+    {
+      "id": "DISARM_narratives_45_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Accounts run by a political campaign pretend to be members of an opposing candidate's ethnic group. They then post inflammatory or foolish content to make that candidate's supporters appear toxic or un-intelligent.",
+      "output": "{\n  \"meta_narrative\": \"Digital Blackface\",\n  \"primary_disarm_technique\": \"T0094.002: Utilise Butterfly Attacks\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"digital blackface\",\n    \"false persona\",\n    \"impersonating supporters\",\n    \"toxic\",\n    \"provocation\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-046",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Digital Blackface",
+        "primary_disarm_technique": "T0094.002: Utilise Butterfly Attacks",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "digital blackface",
+          "false persona",
+          "impersonating supporters",
+          "toxic",
+          "provocation"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979844"
+    },
+    {
+      "id": "DISARM_narratives_46_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A campaign creates dozens of low-quality blogs and articles filled with negative keywords about an opponent. Over time, this manipulates search engine results, so when a user Googles the candidate's name, the first page is filled with negative stories.",
+      "output": "{\n  \"meta_narrative\": \"Search Engine Poisoning\",\n  \"primary_disarm_technique\": \"T0046: Use Search Engine Optimisation\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"SEO\",\n    \"search engine poisoning\",\n    \"negative keywords\",\n    \"Google results\",\n    \"blog spam\"\n  ],\n  \"platform\": \"Google Search\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-047",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Search Engine Poisoning",
+        "primary_disarm_technique": "T0046: Use Search Engine Optimisation",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "SEO",
+          "search engine poisoning",
+          "negative keywords",
+          "Google results",
+          "blog spam"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979860"
+    },
+    {
+      "id": "DISARM_narratives_47_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate's past statement opposing a policy that benefits a specific region (e.g., resource control in the Niger Delta) is endlessly recycled to paint them as an enemy of that entire region.",
+      "output": "{\n  \"meta_narrative\": \"Framing Opponent as Anti-Region\",\n  \"primary_disarm_technique\": \"T0084: Reuse Existing Content\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"anti-region\",\n    \"Niger Delta\",\n    \"resource control\",\n    \"enemy of the people\",\n    \"old statement\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-048",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Framing Opponent as Anti-Region",
+        "primary_disarm_technique": "T0084: Reuse Existing Content",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "anti-region",
+          "Niger Delta",
+          "resource control",
+          "enemy of the people",
+          "old statement"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979873"
+    },
+    {
+      "id": "DISARM_narratives_48_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A coordinated campaign reports tens of thousands of legitimate social media posts containing official INEC results as 'spam' or 'fake news,' successfully getting them taken down and creating an information vacuum.",
+      "output": "{\n  \"meta_narrative\": \"The Rigged Election\",\n  \"primary_disarm_technique\": \"T0124.001: Report Non-Violative Opposing Content\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"mass reporting\",\n    \"takedown\",\n    \"content moderation abuse\",\n    \"spam\",\n    \"information vacuum\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-049",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Rigged Election",
+        "primary_disarm_technique": "T0124.001: Report Non-Violative Opposing Content",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "mass reporting",
+          "takedown",
+          "content moderation abuse",
+          "spam",
+          "information vacuum"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979970"
+    },
+    {
+      "id": "DISARM_narratives_49_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A narrative is built that a candidate 'did not want to run' but was 'begged by the people' to save the country. This frames them as selfless and above personal ambition.",
+      "output": "{\n  \"meta_narrative\": \"The Reluctant Candidate\",\n  \"primary_disarm_technique\": \"T0082: Develop New Narratives\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"reluctant candidate\",\n    \"begged to run\",\n    \"selfless\",\n    \"duty\",\n    \"above ambition\"\n  ],\n  \"platform\": \"Speeches\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-050",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Reluctant Candidate",
+        "primary_disarm_technique": "T0082: Develop New Narratives",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "reluctant candidate",
+          "begged to run",
+          "selfless",
+          "duty",
+          "above ambition"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979984"
+    },
+    {
+      "id": "DISARM_narratives_50_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "The verified Twitter account of a popular Afrobeats star is hacked, and a tweet is posted endorsing a candidate. The tweet is deleted within an hour, but screenshots are captured and spread for days as if it were a real endorsement.",
+      "output": "{\n  \"meta_narrative\": \"Fake Celebrity Endorsement via Hacking\",\n  \"primary_disarm_technique\": \"T0150.005: Compromised Asset\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"hacked account\",\n    \"celebrity endorsement\",\n    \"Afrobeats star\",\n    \"deleted tweet\",\n    \"screenshot\",\n    \"fake endorsement\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-051",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Fake Celebrity Endorsement via Hacking",
+        "primary_disarm_technique": "T0150.005: Compromised Asset",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "hacked account",
+          "celebrity endorsement",
+          "Afrobeats star",
+          "deleted tweet",
+          "screenshot",
+          "fake endorsement"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.979997"
+    },
+    {
+      "id": "DISARM_narratives_51_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A youth-backed candidate's supporters frame the election as a battle between the 'old, corrupt generation' and the 'new, digital generation'. Any older candidate is labelled a 'dinosaur' unfit for the 21st century.",
+      "output": "{\n  \"meta_narrative\": \"Generational Warfare\",\n  \"primary_disarm_technique\": \"T0079: Divide\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"generational war\",\n    \"youth vs old guard\",\n    \"dinosaur\",\n    \"digital age\",\n    \"unfit\",\n    \"not-too-young-to-run\"\n  ],\n  \"platform\": \"TikTok\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-052",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Generational Warfare",
+        "primary_disarm_technique": "T0079: Divide",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "generational war",
+          "youth vs old guard",
+          "dinosaur",
+          "digital age",
+          "unfit",
+          "not-too-young-to-run"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980010"
+    },
+    {
+      "id": "DISARM_narratives_52_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Photos of ballot papers found discarded by a roadside (a real but isolated incident) are shared with the false claim that this is happening nationwide, proving that millions of votes are being thrown away.",
+      "output": "{\n  \"meta_narrative\": \"Compromised Election Materials\",\n  \"primary_disarm_technique\": \"T0023: Distort Facts (by misrepresenting scale)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"ballot papers\",\n    \"discarded\",\n    \"nationwide\",\n    \"votes thrown away\",\n    \"isolated incident\",\n    \"amplification\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-053",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Compromised Election Materials",
+        "primary_disarm_technique": "T0023: Distort Facts (by misrepresenting scale)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "ballot papers",
+          "discarded",
+          "nationwide",
+          "votes thrown away",
+          "isolated incident",
+          "amplification"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980022"
+    },
+    {
+      "id": "DISARM_narratives_53_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate who previously served in what is now considered a 'corrupt' government is reframed as someone who 'saw the light' and is now returning to 'clean up the system he once knew.' This turns a negative into a perceived positive.",
+      "output": "{\n  \"meta_narrative\": \"The Prodigal Son Returns\",\n  \"primary_disarm_technique\": \"T0083: Integrate Target Audience Vulnerabilities into Narrative (the desire for a repentant hero)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"prodigal son\",\n    \"reformed\",\n    \"clean up the system\",\n    \"saw the light\",\n    \"insider knowledge\"\n  ],\n  \"platform\": \"Interviews\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-054",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Prodigal Son Returns",
+        "primary_disarm_technique": "T0083: Integrate Target Audience Vulnerabilities into Narrative (the desire for a repentant hero)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "prodigal son",
+          "reformed",
+          "clean up the system",
+          "saw the light",
+          "insider knowledge"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980036"
+    },
+    {
+      "id": "DISARM_narratives_54_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "On election eve, a video is circulated of what appears to be a violent clash between supporters of APC and PDP. The video is actually from a Nollywood movie or a skirmish years ago, intended to scare people from going to polling areas.",
+      "output": "{\n  \"meta_narrative\": \"Creating Fake Partisan Clashes\",\n  \"primary_disarm_technique\": \"T0084: Reuse Existing Content\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"APC vs PDP\",\n    \"violent clash\",\n    \"Nollywood movie\",\n    \"old video\",\n    \"scare tactics\",\n    \"election eve\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Voter Suppression\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-055",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Creating Fake Partisan Clashes",
+        "primary_disarm_technique": "T0084: Reuse Existing Content",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "APC vs PDP",
+          "violent clash",
+          "Nollywood movie",
+          "old video",
+          "scare tactics",
+          "election eve"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980048"
+    },
+    {
+      "id": "DISARM_narratives_55_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate is accused of having a secret pro-LGBTQ+ agenda, backed by Western governments who want to 'force homosexuality on Nigeria.' A picture of the candidate with a known gay rights activist is used as 'proof'.",
+      "output": "{\n  \"meta_narrative\": \"LGBTQ+ Rights as a Wedge Issue\",\n  \"primary_disarm_technique\": \"T0081.006: Identify Wedge Issues\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"LGBTQ+\",\n    \"homosexuality\",\n    \"Western agenda\",\n    \"wedge issue\",\n    \"pro-gay\",\n    \"family values\"\n  ],\n  \"platform\": \"Blogs\",\n  \"language\": \"en\",\n  \"category\": \"Geopolitical Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-056",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "LGBTQ+ Rights as a Wedge Issue",
+        "primary_disarm_technique": "T0081.006: Identify Wedge Issues",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "LGBTQ+",
+          "homosexuality",
+          "Western agenda",
+          "wedge issue",
+          "pro-gay",
+          "family values"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980061"
+    },
+    {
+      "id": "DISARM_narratives_56_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "An audio deepfake is created where a candidate appears to be speaking in a local dialect, making derogatory remarks about the local chief or tradition. This highly targeted message is sent to WhatsApp groups in that specific community.",
+      "output": "{\n  \"meta_narrative\": \"Using AI for Hyper-Personalized Attacks\",\n  \"primary_disarm_technique\": \"T0088.001: Develop AI-Generated Audio (Deepfakes)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"audio deepfake\",\n    \"local dialect\",\n    \"derogatory remarks\",\n    \"hyper-targeted\",\n    \"WhatsApp group\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-057",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Using AI for Hyper-Personalized Attacks",
+        "primary_disarm_technique": "T0088.001: Develop AI-Generated Audio (Deepfakes)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "audio deepfake",
+          "local dialect",
+          "derogatory remarks",
+          "hyper-targeted",
+          "WhatsApp group"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980074"
+    },
+    {
+      "id": "DISARM_narratives_57_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Any unfavorable story published by a major newspaper (e.g., The Guardian, Punch) is immediately labelled as an 'attack piece' because the newspaper's owner 'is friends with' an opposing candidate.",
+      "output": "{\n  \"meta_narrative\": \"The Biased Media\",\n  \"primary_disarm_technique\": \"T0075.001: Discredit Credible Sources\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"biased media\",\n    \"attack piece\",\n    \"media owner\",\n    \"hatchet job\",\n    \"discredit journalism\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-058",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Biased Media",
+        "primary_disarm_technique": "T0075.001: Discredit Credible Sources",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "biased media",
+          "attack piece",
+          "media owner",
+          "hatchet job",
+          "discredit journalism"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980087"
+    },
+    {
+      "id": "DISARM_narratives_58_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A powerful outgoing politician or former president (a 'godfather') is shown raising the hand of their chosen successor. This is framed as a transfer of power and wisdom, while opponents frame it as proof the candidate is a 'pawn.'",
+      "output": "{\n  \"meta_narrative\": \"The Kingmaker anointing a Successor\",\n  \"primary_disarm_technique\": \"T0136.006: Cultivate Support for Ally\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"kingmaker\",\n    \"godfather\",\n    \"anointing\",\n    \"successor\",\n    \"pawn\",\n    \"continuity\"\n  ],\n  \"platform\": \"Rallies\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-059",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Kingmaker anointing a Successor",
+        "primary_disarm_technique": "T0136.006: Cultivate Support for Ally",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "kingmaker",
+          "godfather",
+          "anointing",
+          "successor",
+          "pawn",
+          "continuity"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980100"
+    },
+    {
+      "id": "DISARM_narratives_59_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "During a fuel or currency scarcity crisis, the crisis is blamed on 'saboteurs' from a rival ethnic or political group who are 'trying to make the government fail' before an election.",
+      "output": "{\n  \"meta_narrative\": \"Economic Sabotage Narrative\",\n  \"primary_disarm_technique\": \"T0077: Distract\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"sabotage\",\n    \"fuel scarcity\",\n    \"naira scarcity\",\n    \"economic warfare\",\n    \"blame game\"\n  ],\n  \"platform\": \"Press Conferences\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-060",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Economic Sabotage Narrative",
+        "primary_disarm_technique": "T0077: Distract",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "sabotage",
+          "fuel scarcity",
+          "naira scarcity",
+          "economic warfare",
+          "blame game"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980112"
+    },
+    {
+      "id": "DISARM_narratives_60_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A new, unknown political term (e.g., 'Operation Golden Thumb') is created by a campaign. They pre-emptively flood blogs and fringe sites with content defining the term in a way that benefits them. When they start using the term on social media, anyone who searches for it finds only their propaganda.",
+      "output": "{\n  \"meta_narrative\": \"Exploiting Data Voids\",\n  \"primary_disarm_technique\": \"T0081.002: Identify Data Voids (and exploit them)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"data void\",\n    \"new term\",\n    \"strategic framing\",\n    \"search results\",\n    \"pre-emptive content\"\n  ],\n  \"platform\": \"Google Search\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-061",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Exploiting Data Voids",
+        "primary_disarm_technique": "T0081.002: Identify Data Voids (and exploit them)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "data void",
+          "new term",
+          "strategic framing",
+          "search results",
+          "pre-emptive content"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980124"
+    },
+    {
+      "id": "DISARM_narratives_61_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "To undermine a Pentecostal candidate, opponents circulate messages in traditional Catholic and Anglican WhatsApp groups claiming the candidate's church promotes 'prosperity gospel' which is 'heretical' and financially exploitative, aiming to divide the Christian vote.",
+      "output": "{\n  \"meta_narrative\": \"Intra-Religious Conflict\",\n  \"primary_disarm_technique\": \"T0079: Divide\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Pentecostal\",\n    \"Catholic\",\n    \"heretical\",\n    \"prosperity gospel\",\n    \"divide Christians\",\n    \"doctrinal dispute\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-062",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Intra-Religious Conflict",
+        "primary_disarm_technique": "T0079: Divide",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Pentecostal",
+          "Catholic",
+          "heretical",
+          "prosperity gospel",
+          "divide Christians",
+          "doctrinal dispute"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980139"
+    },
+    {
+      "id": "DISARM_narratives_62_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate's estranged sibling is given a platform on a popular YouTube channel to share unsubstantiated stories of childhood cruelty or financial dishonesty, aiming to create a narrative that 'if they can't be trusted by their own family, they can't be trusted by Nigeria'.",
+      "output": "{\n  \"meta_narrative\": \"Character Assassination (Family)\",\n  \"primary_disarm_technique\": \"T0135.001: Smear\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"estranged sibling\",\n    \"family drama\",\n    \"childhood stories\",\n    \"YouTube interview\",\n    \"can't be trusted\"\n  ],\n  \"platform\": \"YouTube\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-063",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Character Assassination (Family)",
+        "primary_disarm_technique": "T0135.001: Smear",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "estranged sibling",
+          "family drama",
+          "childhood stories",
+          "YouTube interview",
+          "can't be trusted"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980151"
+    },
+    {
+      "id": "DISARM_narratives_63_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A narrative claims that mobile network operators (e.g., MTN, Glo) have been paid by the government to throttle internet speeds in opposition strongholds on election day, to prevent citizens from uploading evidence of rigging to social media or the IReV portal.",
+      "output": "{\n  \"meta_narrative\": \"Compromised Data Transmission\",\n  \"primary_disarm_technique\": \"T0022: Leverage Conspiracy Theory Narratives\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"IReV\",\n    \"data throttling\",\n    \"network operators\",\n    \"upload speed\",\n    \"evidence suppression\",\n    \"MTN\",\n    \"Glo\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-064",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Compromised Data Transmission",
+        "primary_disarm_technique": "T0022: Leverage Conspiracy Theory Narratives",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "IReV",
+          "data throttling",
+          "network operators",
+          "upload speed",
+          "evidence suppression",
+          "MTN",
+          "Glo"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980165"
+    },
+    {
+      "id": "DISARM_narratives_64_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A fake 'INEC update' is circulated, claiming that voters now need to present their National Identity Number (NIN) slip alongside their PVC at the polling unit. This is intended to disenfranchise those who don't have the slip readily available.",
+      "output": "{\n  \"meta_narrative\": \"False Information on Required Documents\",\n  \"primary_disarm_technique\": \"T0023: Distort Facts\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"NIN slip\",\n    \"PVC\",\n    \"required documents\",\n    \"fake update\",\n    \"voting requirements\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Voter Suppression\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-065",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "False Information on Required Documents",
+        "primary_disarm_technique": "T0023: Distort Facts",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "NIN slip",
+          "PVC",
+          "required documents",
+          "fake update",
+          "voting requirements"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980177"
+    },
+    {
+      "id": "DISARM_narratives_65_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "The personal phone numbers and home addresses of vocal, mid-level opposition supporters are compiled and shared in a Telegram channel, leading to a flood of threatening calls and messages designed to silence them and intimidate others.",
+      "output": "{\n  \"meta_narrative\": \"Doxing of Opposition Supporters\",\n  \"primary_disarm_technique\": \"T0048.004: Dox\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"doxing\",\n    \"phone number\",\n    \"address leak\",\n    \"Telegram\",\n    \"threatening calls\",\n    \"silencing dissent\"\n  ],\n  \"platform\": \"Telegram\",\n  \"language\": \"en\",\n  \"category\": \"Voter Intimidation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-066",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Doxing of Opposition Supporters",
+        "primary_disarm_technique": "T0048.004: Dox",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "doxing",
+          "phone number",
+          "address leak",
+          "Telegram",
+          "threatening calls",
+          "silencing dissent"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980190"
+    },
+    {
+      "id": "DISARM_narratives_66_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate is accused of belonging to a secret society or university confraternity (cult), with old, grainy photos of them at a student gathering used as 'proof.' This narrative plays on widespread fears about the influence of these groups.",
+      "output": "{\n  \"meta_narrative\": \"Allegations of Cult Membership\",\n  \"primary_disarm_technique\": \"T0135.001: Smear\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"secret society\",\n    \"cult\",\n    \"confraternity\",\n    \"initiation\",\n    \"grainy photo\",\n    \"hidden agenda\"\n  ],\n  \"platform\": \"Blogs\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-067",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Allegations of Cult Membership",
+        "primary_disarm_technique": "T0135.001: Smear",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "secret society",
+          "cult",
+          "confraternity",
+          "initiation",
+          "grainy photo",
+          "hidden agenda"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980204"
+    },
+    {
+      "id": "DISARM_narratives_67_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate, during a campaign rally in a region with a strong ethnic identity, promises to champion the creation of a new state or local government area for them if elected, tapping into long-held political aspirations to win a block vote.",
+      "output": "{\n  \"meta_narrative\": \"Promise of State/LGA Creation\",\n  \"primary_disarm_technique\": \"T0138.001: Encourage (to vote based on promise)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"state creation\",\n    \"new LGA\",\n    \"political promise\",\n    \"ethnic identity\",\n    \"zoning\",\n    \"aspiration\"\n  ],\n  \"platform\": \"Rallies\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-068",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Promise of State/LGA Creation",
+        "primary_disarm_technique": "T0138.001: Encourage (to vote based on promise)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "state creation",
+          "new LGA",
+          "political promise",
+          "ethnic identity",
+          "zoning",
+          "aspiration"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980217"
+    },
+    {
+      "id": "DISARM_narratives_68_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate with strong support in the diaspora is framed as a 'candidate for Twitter and London,' implying they are disconnected from the reality of ordinary Nigerians and that their support is not 'on the ground'.",
+      "output": "{\n  \"meta_narrative\": \"Diaspora as a Political Force\",\n  \"primary_disarm_technique\": \"T0076: Distort (the nature of their support)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"diaspora\",\n    \"Twitter candidate\",\n    \"not on ground\",\n    \"out of touch\",\n    \"London\",\n    \"USA\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Geopolitical Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-069",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Diaspora as a Political Force",
+        "primary_disarm_technique": "T0076: Distort (the nature of their support)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "diaspora",
+          "Twitter candidate",
+          "not on ground",
+          "out of touch",
+          "London",
+          "USA"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.980230"
+    },
+    {
+      "id": "DISARM_narratives_69_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Narratives claim that INEC's ad-hoc staff, often youth corpers (NYSC), are easily bribed and are the 'weakest link' in the electoral process, aiming to discredit the integrity of polling unit operations wholesale.",
+      "output": "{\n  \"meta_narrative\": \"Discrediting Ad-Hoc Staff\",\n  \"primary_disarm_technique\": \"T0075: Dismiss (the integrity of a group)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"ad-hoc staff\",\n    \"NYSC\",\n    \"youth corper\",\n    \"bribed\",\n    \"weakest link\",\n    \"polling unit\"\n  ],\n  \"platform\": \"Online Forums\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-070",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Discrediting Ad-Hoc Staff",
+        "primary_disarm_technique": "T0075: Dismiss (the integrity of a group)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "ad-hoc staff",
+          "NYSC",
+          "youth corper",
+          "bribed",
+          "weakest link",
+          "polling unit"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.981286"
+    },
+    {
+      "id": "DISARM_narratives_70_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "During a televised presidential debate, as a rival candidate is speaking, a bot network floods the official debate hashtag with K-pop fancams or Nollywood memes to disrupt the online conversation and prevent the candidate's message from gaining traction.",
+      "output": "{\n  \"meta_narrative\": \"Hashtag Spamming with Irrelevant Content\",\n  \"primary_disarm_technique\": \"T0049.008: Generate Information Pollution\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"hashtag hijacking\",\n    \"K-pop fancam\",\n    \"Nollywood meme\",\n    \"bot network\",\n    \"debate\",\n    \"spam\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-071",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Hashtag Spamming with Irrelevant Content",
+        "primary_disarm_technique": "T0049.008: Generate Information Pollution",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "hashtag hijacking",
+          "K-pop fancam",
+          "Nollywood meme",
+          "bot network",
+          "debate",
+          "spam"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.981378"
+    },
+    {
+      "id": "DISARM_narratives_71_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate known for being fiscally conservative or not engaging in lavish public spending is labelled as 'stingy'. In a political culture where patronage is often expected, this is used to frame them as someone who will not 'take care of the people'.",
+      "output": "{\n  \"meta_narrative\": \"The 'Stingy' Candidate\",\n  \"primary_disarm_technique\": \"T0135.001: Smear\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"stingy\",\n    \"patronage\",\n    \"stomach infrastructure\",\n    \"no generosity\",\n    \"fiscally conservative\"\n  ],\n  \"platform\": \"TikTok\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-072",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The 'Stingy' Candidate",
+        "primary_disarm_technique": "T0135.001: Smear",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "stingy",
+          "patronage",
+          "stomach infrastructure",
+          "no generosity",
+          "fiscally conservative"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.981487"
+    },
+    {
+      "id": "DISARM_narratives_72_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "In a state with a dominant ethnic group and several smaller ones, a narrative is pushed that a candidate from a minority group will use their power to marginalize the majority, playing on the majority's fear of losing its dominant position.",
+      "output": "{\n  \"meta_narrative\": \"Minority vs. Majority Dynamics\",\n  \"primary_disarm_technique\": \"T0135.004: Polarise\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"minority candidate\",\n    \"majority rule\",\n    \"fear of marginalization\",\n    \"ethnic dynamics\",\n    \"reverse discrimination\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-073",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Minority vs. Majority Dynamics",
+        "primary_disarm_technique": "T0135.004: Polarise",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "minority candidate",
+          "majority rule",
+          "fear of marginalization",
+          "ethnic dynamics",
+          "reverse discrimination"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.981509"
+    },
+    {
+      "id": "DISARM_narratives_73_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A female candidate is subjected to a coordinated campaign of gendered disinformation, including slut-shaming, questioning her fitness to lead as a woman, and creating deepfake pornographic images of her.",
+      "output": "{\n  \"meta_narrative\": \"Targeting of Female Politicians\",\n  \"primary_disarm_technique\": \"T0048.002: Harass People Based on Identities\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"female candidate\",\n    \"gendered attack\",\n    \"slut-shaming\",\n    \"unfit woman\",\n    \"deepfake porn\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Voter Intimidation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-074",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Targeting of Female Politicians",
+        "primary_disarm_technique": "T0048.002: Harass People Based on Identities",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "female candidate",
+          "gendered attack",
+          "slut-shaming",
+          "unfit woman",
+          "deepfake porn"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.981525"
+    },
+    {
+      "id": "DISARM_narratives_74_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "After a complex election tribunal ruling, partisan lawyers and influencers immediately go online to deliberately misinterpret the judgement, claiming a total victory on all points when the reality was a mixed or procedural ruling, causing confusion.",
+      "output": "{\n  \"meta_narrative\": \"Misrepresenting Court Judgements\",\n  \"primary_disarm_technique\": \"T0023: Distort Facts\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"election tribunal\",\n    \"court judgement\",\n    \"misinterpretation\",\n    \"legal analysis\",\n    \"influencer lawyer\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-075",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Misrepresenting Court Judgements",
+        "primary_disarm_technique": "T0023: Distort Facts",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "election tribunal",
+          "court judgement",
+          "misinterpretation",
+          "legal analysis",
+          "influencer lawyer"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.981569"
+    },
+    {
+      "id": "DISARM_narratives_75_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A network of dozens of Facebook accounts is created using AI-generated profile pictures (GANs). These accounts pose as ordinary Nigerians from different regions and are used to leave comments of support on a candidate's page, creating a false sense of widespread, organic backing.",
+      "output": "{\n  \"meta_narrative\": \"AI-Generated Persona Network\",\n  \"primary_disarm_technique\": \"T0145.002: AI-Generated Account Imagery\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"AI-generated profile picture\",\n    \"GAN\",\n    \"false persona network\",\n    \"inauthentic comments\",\n    \"fake organic support\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-076",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "AI-Generated Persona Network",
+        "primary_disarm_technique": "T0145.002: AI-Generated Account Imagery",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "AI-generated profile picture",
+          "GAN",
+          "false persona network",
+          "inauthentic comments",
+          "fake organic support"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.981604"
+    },
+    {
+      "id": "DISARM_narratives_76_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "On election day, rumors spread on WhatsApp that the military has set up blockades on major highways connecting cities (e.g., Lagos-Ibadan expressway), preventing people who traveled to their home states from returning, thus discouraging travel-to-vote.",
+      "output": "{\n  \"meta_narrative\": \"Rumors of Military Blockades\",\n  \"primary_disarm_technique\": \"T0139.001: Discourage (travel)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"military blockade\",\n    \"highway\",\n    \"travel-to-vote\",\n    \"roadblock\",\n    \"stuck in village\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Voter Suppression\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-077",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Rumors of Military Blockades",
+        "primary_disarm_technique": "T0139.001: Discourage (travel)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "military blockade",
+          "highway",
+          "travel-to-vote",
+          "roadblock",
+          "stuck in village"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.981786"
+    },
+    {
+      "id": "DISARM_narratives_77_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A short, out-of-context clip of a candidate stumbling over a word or making a gaffe during a long speech is edited into a loop, set to comical music, and spread on TikTok to portray them as unintelligent or incoherent.",
+      "output": "{\n  \"meta_narrative\": \"The Intellectual lightweight\",\n  \"primary_disarm_technique\": \"T0087.002: Deceptively Edit Video (Cheap Fakes)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"gaffe\",\n    \"stumble\",\n    \"incoherent\",\n    \"unintelligent\",\n    \"TikTok meme\",\n    \"out-of-context clip\"\n  ],\n  \"platform\": \"TikTok\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-078",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Intellectual lightweight",
+        "primary_disarm_technique": "T0087.002: Deceptively Edit Video (Cheap Fakes)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "gaffe",
+          "stumble",
+          "incoherent",
+          "unintelligent",
+          "TikTok meme",
+          "out-of-context clip"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.981894"
+    },
+    {
+      "id": "DISARM_narratives_78_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Political actors co-opt the language and hashtags of a legitimate social movement like #EndSARS, framing their political opponent as being part of the 'oppressive forces' the movement fought against, even if there is no direct link.",
+      "output": "{\n  \"meta_narrative\": \"Hijacking Social Justice Movements\",\n  \"primary_disarm_technique\": \"T0003: Leverage Existing Narratives (social grievances)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"EndSARS\",\n    \"social justice\",\n    \"co-opted hashtag\",\n    \"oppressive forces\",\n    \"weaponizing movements\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-079",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Hijacking Social Justice Movements",
+        "primary_disarm_technique": "T0003: Leverage Existing Narratives (social grievances)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "EndSARS",
+          "social justice",
+          "co-opted hashtag",
+          "oppressive forces",
+          "weaponizing movements"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.981957"
+    },
+    {
+      "id": "DISARM_narratives_79_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Hours before polling begins, a high-quality graphic circulates, designed to look like a press release from a smaller party, announcing their candidate has withdrawn from the race and endorsed a major candidate. This is meant to confuse and redirect the smaller party's voters.",
+      "output": "{\n  \"meta_narrative\": \"Fake Withdrawals\",\n  \"primary_disarm_technique\": \"T0085.003: Develop Inauthentic News Articles (in graphic form)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"candidate withdrawal\",\n    \"endorsed\",\n    \"press release\",\n    \"fake graphic\",\n    \"last minute\",\n    \"confuse voters\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-080",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Fake Withdrawals",
+        "primary_disarm_technique": "T0085.003: Develop Inauthentic News Articles (in graphic form)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "candidate withdrawal",
+          "endorsed",
+          "press release",
+          "fake graphic",
+          "last minute",
+          "confuse voters"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982008"
+    },
+    {
+      "id": "DISARM_narratives_80_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate is accused of taking funding from 'pro-Palestine Arab nations' to 'promote an Islamic agenda in Nigeria.' This is used to stoke suspicion among Christian voters and link local politics to a complex international conflict.",
+      "output": "{\n  \"meta_narrative\": \"Weaponizing Israel/Palestine Conflict\",\n  \"primary_disarm_technique\": \"T0074.001: Geopolitical Advantage (by smearing opponent)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Palestine\",\n    \"Arab funding\",\n    \"Islamic agenda\",\n    \"foreign money\",\n    \"geopolitical wedge\"\n  ],\n  \"platform\": \"Blogs\",\n  \"language\": \"en\",\n  \"category\": \"Geopolitical Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-081",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Weaponizing Israel/Palestine Conflict",
+        "primary_disarm_technique": "T0074.001: Geopolitical Advantage (by smearing opponent)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Palestine",
+          "Arab funding",
+          "Islamic agenda",
+          "foreign money",
+          "geopolitical wedge"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982134"
+    },
+    {
+      "id": "DISARM_narratives_81_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate who prefers controlled interviews and limited public debates is framed as arrogant, elitist, and afraid to face the Nigerian people. Opponents' slogans become 'He is hiding!' or 'He thinks he is too big for us'.",
+      "output": "{\n  \"meta_narrative\": \"The Inaccessible Leader\",\n  \"primary_disarm_technique\": \"T0135.001: Smear\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"inaccessible\",\n    \"arrogant\",\n    \"hiding\",\n    \"elitist\",\n    \"afraid of debate\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-082",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Inaccessible Leader",
+        "primary_disarm_technique": "T0135.001: Smear",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "inaccessible",
+          "arrogant",
+          "hiding",
+          "elitist",
+          "afraid of debate"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982224"
+    },
+    {
+      "id": "DISARM_narratives_82_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A fake 'Government Security Notice' is spread on the eve of the election, announcing a 24-hour curfew in a specific state, aiming to suppress turnout by making people believe movement is illegal.",
+      "output": "{\n  \"meta_narrative\": \"Fake Curfew Announcements\",\n  \"primary_disarm_technique\": \"T0123: Control Information Environment through Offensive Cyberspace Operations (by creating false restrictions)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"curfew\",\n    \"security notice\",\n    \"24-hour\",\n    \"movement restriction\",\n    \"fake government announcement\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Voter Suppression\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-083",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Fake Curfew Announcements",
+        "primary_disarm_technique": "T0123: Control Information Environment through Offensive Cyberspace Operations (by creating false restrictions)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "curfew",
+          "security notice",
+          "24-hour",
+          "movement restriction",
+          "fake government announcement"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982340"
+    },
+    {
+      "id": "DISARM_narratives_83_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Supporters of a candidate from a specific church (e.g., Deeper Life) attack the character of another candidate based on the perceived social liberalism of their church (e.g., House on the Rock), accusing them of not being a 'true Christian'.",
+      "output": "{\n  \"meta_narrative\": \"Denominational Attacks\",\n  \"primary_disarm_technique\": \"T0079: Divide\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"church denomination\",\n    \"Deeper Life\",\n    \"House on the Rock\",\n    \"true Christian\",\n    \"denominational rivalry\",\n    \"social liberalism\"\n  ],\n  \"platform\": \"Facebook Groups\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-084",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Denominational Attacks",
+        "primary_disarm_technique": "T0079: Divide",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "church denomination",
+          "Deeper Life",
+          "House on the Rock",
+          "true Christian",
+          "denominational rivalry",
+          "social liberalism"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982465"
+    },
+    {
+      "id": "DISARM_narratives_84_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A story is fabricated about a new INEC policy called 'BVAD' (Biometric Voter Authentication & De-registration), claiming it will be used to secretly de-register opposition voters. The aim is to create confusion with the real 'BVAS'.",
+      "output": "{\n  \"meta_narrative\": \"Deliberate Confusion of Acronyms\",\n  \"primary_disarm_technique\": \"T0082: Develop New Narratives\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"acronym confusion\",\n    \"BVAD\",\n    \"BVAS\",\n    \"de-register\",\n    \"fake policy\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-085",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Deliberate Confusion of Acronyms",
+        "primary_disarm_technique": "T0082: Develop New Narratives",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "acronym confusion",
+          "BVAD",
+          "BVAS",
+          "de-register",
+          "fake policy"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982506"
+    },
+    {
+      "id": "DISARM_narratives_85_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Flyers are distributed with a QR code promising 'free campaign airtime'. When scanned, the QR code leads to a phishing website designed to collect personal data or a fake news page promoting the candidate.",
+      "output": "{\n  \"meta_narrative\": \"QR Code Phishing\",\n  \"primary_disarm_technique\": \"T0153.004: QR Code Asset (used maliciously)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"QR code\",\n    \"phishing\",\n    \"free airtime\",\n    \"data collection\",\n    \"malicious link\"\n  ],\n  \"platform\": \"Physical Flyers\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-086",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "QR Code Phishing",
+        "primary_disarm_technique": "T0153.004: QR Code Asset (used maliciously)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "QR code",
+          "phishing",
+          "free airtime",
+          "data collection",
+          "malicious link"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982529"
+    },
+    {
+      "id": "DISARM_narratives_86_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A powerful but unpopular political figure is claimed to be the 'real power' behind a popular candidate. The narrative suggests that a vote for the candidate is actually a vote for the unpopular 'puppet master' to rule from the shadows.",
+      "output": "{\n  \"meta_narrative\": \"The Puppet Master Narrative\",\n  \"primary_disarm_technique\": \"T0022: Leverage Conspiracy Theory Narratives\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"puppet master\",\n    \"godfather\",\n    \"ruling from shadows\",\n    \"pawn\",\n    \"secret control\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-087",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Puppet Master Narrative",
+        "primary_disarm_technique": "T0022: Leverage Conspiracy Theory Narratives",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "puppet master",
+          "godfather",
+          "ruling from shadows",
+          "pawn",
+          "secret control"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982545"
+    },
+    {
+      "id": "DISARM_narratives_87_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Supporters of a candidate openly threaten on social media that if their candidate doesn't win, 'the country will burn' or 'there will be no peace.' This is designed to intimidate undecided voters into choosing the 'safe' option to avoid chaos.",
+      "output": "{\n  \"meta_narrative\": \"Threat of Post-Election Violence\",\n  \"primary_disarm_technique\": \"T0140.002: Intimidate\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"threat of violence\",\n    \"country will burn\",\n    \"no peace\",\n    \"intimidation\",\n    \"post-election violence\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Voter Intimidation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-088",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Threat of Post-Election Violence",
+        "primary_disarm_technique": "T0140.002: Intimidate",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "threat of violence",
+          "country will burn",
+          "no peace",
+          "intimidation",
+          "post-election violence"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982563"
+    },
+    {
+      "id": "DISARM_narratives_88_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A video of INEC ad-hoc staff arriving late to one polling unit out of thousands is amplified by a network of accounts to create the impression that the entire election is disorganized and failing nationwide, eroding confidence from the start.",
+      "output": "{\n  \"meta_narrative\": \"Decontextualized Logistical Failures\",\n  \"primary_disarm_technique\": \"T0023.001: Reframe Context\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"late arrival\",\n    \"logistical failure\",\n    \"disorganized\",\n    \"decontextualized\",\n    \"amplification\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-089",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Decontextualized Logistical Failures",
+        "primary_disarm_technique": "T0023.001: Reframe Context",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "late arrival",
+          "logistical failure",
+          "disorganized",
+          "decontextualized",
+          "amplification"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982577"
+    },
+    {
+      "id": "DISARM_narratives_89_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "In a cosmopolitan city like Abuja or Port Harcourt, a narrative is pushed that only the 'original inhabitants' or 'indigenes' have the moral right to govern, framing candidates from other parts of the country as 'settlers'.",
+      "output": "{\n  \"meta_narrative\": \"The 'Original' Inhabitants\",\n  \"primary_disarm_technique\": \"T0079: Divide\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"indigenes\",\n    \"settlers\",\n    \"original inhabitants\",\n    \"moral right\",\n    \"cosmopolitan city\"\n  ],\n  \"platform\": \"Community Radio\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-090",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The 'Original' Inhabitants",
+        "primary_disarm_technique": "T0079: Divide",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "indigenes",
+          "settlers",
+          "original inhabitants",
+          "moral right",
+          "cosmopolitan city"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982593"
+    },
+    {
+      "id": "DISARM_narratives_90_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A false report of a new, dangerous COVID-19 variant outbreak at specific polling units is spread on election day to scare away elderly voters or those with health concerns.",
+      "output": "{\n  \"meta_narrative\": \"Fake News about COVID-19 Outbreak\",\n  \"primary_disarm_technique\": \"T0139.001: Discourage (from voting)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"COVID-19\",\n    \"outbreak\",\n    \"new variant\",\n    \"polling unit\",\n    \"health scare\",\n    \"elderly voters\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Voter Suppression\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-091",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Fake News about COVID-19 Outbreak",
+        "primary_disarm_technique": "T0139.001: Discourage (from voting)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "COVID-19",
+          "outbreak",
+          "new variant",
+          "polling unit",
+          "health scare",
+          "elderly voters"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982609"
+    },
+    {
+      "id": "DISARM_narratives_91_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate with a strong policy background but who is not a charismatic public speaker is labelled as 'boring,' 'weak,' and 'lacking passion.' Video clips of their calm, measured speeches are contrasted with fiery speeches from opponents.",
+      "output": "{\n  \"meta_narrative\": \"The Uncharismatic Technocrat\",\n  \"primary_disarm_technique\": \"T0135.001: Smear\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"technocrat\",\n    \"boring\",\n    \"weak\",\n    \"no passion\",\n    \"uncharismatic\",\n    \"policy wonk\"\n  ],\n  \"platform\": \"Memes\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-092",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The Uncharismatic Technocrat",
+        "primary_disarm_technique": "T0135.001: Smear",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "technocrat",
+          "boring",
+          "weak",
+          "no passion",
+          "uncharismatic",
+          "policy wonk"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982682"
+    },
+    {
+      "id": "DISARM_narratives_92_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "Using AI voice cloning, an audio message is created where an opposition leader's voice appears to instruct their supporters to stand down or accept a bribe, and this is circulated within their party's internal WhatsApp groups.",
+      "output": "{\n  \"meta_narrative\": \"Cloned Voice Notes for Deception\",\n  \"primary_disarm_technique\": \"T0088.001: Develop AI-Generated Audio (Deepfakes)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"AI voice cloning\",\n    \"cloned voice\",\n    \"WhatsApp voice note\",\n    \"stand down\",\n    \"internal sabotage\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-093",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Cloned Voice Notes for Deception",
+        "primary_disarm_technique": "T0088.001: Develop AI-Generated Audio (Deepfakes)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "AI voice cloning",
+          "cloned voice",
+          "WhatsApp voice note",
+          "stand down",
+          "internal sabotage"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982695"
+    },
+    {
+      "id": "DISARM_narratives_93_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate's international commitment to clean energy policies is framed locally as a plot to 'shut down the oil industry' and 'destroy the Niger Delta's economy,' turning an environmental stance into a regional economic threat.",
+      "output": "{\n  \"meta_narrative\": \"Framing Environmental Policy as Economic Attack\",\n  \"primary_disarm_technique\": \"T0076: Distort\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"clean energy\",\n    \"net-zero\",\n    \"oil industry\",\n    \"economic attack\",\n    \"Niger Delta\",\n    \"environmental policy\"\n  ],\n  \"platform\": \"Facebook\",\n  \"language\": \"en\",\n  \"category\": \"Geopolitical Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-094",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Framing Environmental Policy as Economic Attack",
+        "primary_disarm_technique": "T0076: Distort",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "clean energy",
+          "net-zero",
+          "oil industry",
+          "economic attack",
+          "Niger Delta",
+          "environmental policy"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982710"
+    },
+    {
+      "id": "DISARM_narratives_94_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A candidate who receives significant crowdfunding from the Nigerian diaspora is accused of being funded by 'foreigners' with unknown agendas, deliberately conflating expatriate Nigerians with non-Nigerian foreign entities.",
+      "output": "{\n  \"meta_narrative\": \"Diaspora Funding as Foreign Interference\",\n  \"primary_disarm_technique\": \"T0023: Distort Facts\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"diaspora funding\",\n    \"crowdfunding\",\n    \"foreign interference\",\n    \"unknown agenda\",\n    \"conflation\"\n  ],\n  \"platform\": \"Press Conferences\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-095",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Diaspora Funding as Foreign Interference",
+        "primary_disarm_technique": "T0023: Distort Facts",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "diaspora funding",
+          "crowdfunding",
+          "foreign interference",
+          "unknown agenda",
+          "conflation"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982722"
+    },
+    {
+      "id": "DISARM_narratives_95_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A false narrative spreads that a new clause in the Electoral Act 'secretly allows' INEC to transmit results manually if the technology fails, which is then interpreted as a 'built-in feature for rigging' by the incumbent.",
+      "output": "{\n  \"meta_narrative\": \"Legalizing Rigging through Legislation\",\n  \"primary_disarm_technique\": \"T0022: Leverage Conspiracy Theory Narratives\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"Electoral Act\",\n    \"secret clause\",\n    \"manual transmission\",\n    \"legal rigging\",\n    \"conspiracy\"\n  ],\n  \"platform\": \"Blogs\",\n  \"language\": \"en\",\n  \"category\": \"Undermining Electoral Institutions\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-096",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Legalizing Rigging through Legislation",
+        "primary_disarm_technique": "T0022: Leverage Conspiracy Theory Narratives",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "Electoral Act",
+          "secret clause",
+          "manual transmission",
+          "legal rigging",
+          "conspiracy"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982735"
+    },
+    {
+      "id": "DISARM_narratives_96_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "In a close-knit community, a powerful community leader or group implicitly threatens that anyone known to vote for an opposition party will be ostracized from community events, denied local business patronage, or shamed publicly.",
+      "output": "{\n  \"meta_narrative\": \"Social Ostracism Threats\",\n  \"primary_disarm_technique\": \"T0140.002: Intimidate (Socially)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"social ostracism\",\n    \"shaming\",\n    \"community pressure\",\n    \"denied patronage\",\n    \"vote with us\"\n  ],\n  \"platform\": \"Community Meetings\",\n  \"language\": \"en\",\n  \"category\": \"Voter Intimidation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-097",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Social Ostracism Threats",
+        "primary_disarm_technique": "T0140.002: Intimidate (Socially)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "social ostracism",
+          "shaming",
+          "community pressure",
+          "denied patronage",
+          "vote with us"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982748"
+    },
+    {
+      "id": "DISARM_narratives_97_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A politician who has switched parties multiple times is labelled a 'political prostitute' with no loyalty or ideology. Their entire political history is presented as evidence of untrustworthiness.",
+      "output": "{\n  \"meta_narrative\": \"The 'Turncoat' Narrative\",\n  \"primary_disarm_technique\": \"T0135.001: Smear\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"turncoat\",\n    \"political prostitute\",\n    \"no loyalty\",\n    \"party switcher\",\n    \"untrustworthy\"\n  ],\n  \"platform\": \"Memes\",\n  \"language\": \"en\",\n  \"category\": \"Candidate-Focused Narratives\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-098",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "The 'Turncoat' Narrative",
+        "primary_disarm_technique": "T0135.001: Smear",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "turncoat",
+          "political prostitute",
+          "no loyalty",
+          "party switcher",
+          "untrustworthy"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982761"
+    },
+    {
+      "id": "DISARM_narratives_98_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "When a social media platform experiences a temporary glitch (e.g., follower counts dropping), partisan actors immediately claim it is a deliberate act of censorship by the platform, in collusion with their opponents, to 'suppress their voice'.",
+      "output": "{\n  \"meta_narrative\": \"Exploiting Platform Glitches\",\n  \"primary_disarm_technique\": \"T0022.002: Develop Original Conspiracy Theory Narratives\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"platform glitch\",\n    \"follower count drop\",\n    \"censorship\",\n    \"suppression\",\n    \"collusion\",\n    \"shadowban\"\n  ],\n  \"platform\": \"Twitter/X\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-099",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Exploiting Platform Glitches",
+        "primary_disarm_technique": "T0022.002: Develop Original Conspiracy Theory Narratives",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "platform glitch",
+          "follower count drop",
+          "censorship",
+          "suppression",
+          "collusion",
+          "shadowban"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982775"
+    },
+    {
+      "id": "DISARM_narratives_99_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A narrative emerges claiming one ethnic group's culture is inherently more 'sophisticated' or 'business-savvy,' and therefore they are 'natural leaders,' while others are framed as lazy or less competent, justifying a perceived birthright to rule.",
+      "output": "{\n  \"meta_narrative\": \"Cultural Superiority\",\n  \"primary_disarm_technique\": \"T0140.003: Spread Hate (disguised as cultural analysis)\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"cultural superiority\",\n    \"ethnic chauvinism\",\n    \"natural leaders\",\n    \"birthright\",\n    \"incompetent\"\n  ],\n  \"platform\": \"WhatsApp\",\n  \"language\": \"en\",\n  \"category\": \"Identity and Polarization\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-100",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Cultural Superiority",
+        "primary_disarm_technique": "T0140.003: Spread Hate (disguised as cultural analysis)",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "cultural superiority",
+          "ethnic chauvinism",
+          "natural leaders",
+          "birthright",
+          "incompetent"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982788"
+    },
+    {
+      "id": "DISARM_narratives_100_20250804_145334",
+      "instruction": "Classify the following content according to DISARM Framework techniques and meta-narratives:",
+      "input_text": "A simple mobile game or web-based quiz is created where players score points by sharing pro-candidate memes or completing tasks that involve following a candidate's social media pages. This masks political astroturfing as entertainment.",
+      "output": "{\n  \"meta_narrative\": \"Gamification of Disinformation\",\n  \"primary_disarm_technique\": \"T0120: Incentivize Sharing\",\n  \"confidence_score\": 0.95,\n  \"key_indicators\": [\n    \"mobile game\",\n    \"quiz\",\n    \"points\",\n    \"share memes\",\n    \"gamification\",\n    \"astroturfing\"\n  ],\n  \"platform\": \"Web\",\n  \"language\": \"en\",\n  \"category\": \"Voter Manipulation\"\n}",
+      "task_type": "disarm_classification",
+      "metadata": {
+        "platform": "disarm",
+        "source_id": "NGA-ELEC-101",
+        "source_name": null,
+        "source_url": null,
+        "post_url": null,
+        "published_at": null,
+        "content_type": "text",
+        "language": "en",
+        "engagement": null
+      },
+      "disarm_labels": {
+        "meta_narrative": "Gamification of Disinformation",
+        "primary_disarm_technique": "T0120: Incentivize Sharing",
+        "technique_id": null,
+        "confidence_score": 0.95,
+        "key_indicators": [
+          "mobile game",
+          "quiz",
+          "points",
+          "share memes",
+          "gamification",
+          "astroturfing"
+        ]
+      },
+      "quality_score": 0.95,
+      "created_at": "2025-08-04T14:53:34.982801"
+    }
+  ]
+}
